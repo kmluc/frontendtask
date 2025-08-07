@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <script src="https://unpkg.com/react@18.2.0/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18.2.0/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.22.9/babel.min.js"></script>
+  <style>
+    /* Add your CSS styles here */
+    /* Requirements:
+       1. Center the app content vertically and horizontally on the page.
+       2. Style the form (input and button) to be visually distinct and user-friendly.
+       3. Style the todo list items with checkboxes, ensuring completed todos have a strikethrough.
+       4. Style the "Clear Completed" button and counts display.
+       5. Ensure the app is responsive (works on mobile and desktop).
+       6. Use simple CSS (e.g., flexbox, basic colors, padding/margins) or frameworks.
+    */
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    function App() {
+      // Task: Build a Todo List application with the following requirements:
+      // 1. Display a form with an input field and an "Add Todo" button.
+      // 2. Allow users to add new todos, which appear in a list below the form.
+      // 3. Each todo item should have a checkbox to mark it as completed (toggle between checked/unchecked).
+      // 4. Display the total number of todos and the number of completed todos.
+      // 5. Include a "Clear Completed" button that removes all completed todos.
+      // 6. Style the app using vanilla CSS (in the <style> tag above) to make it visually appealing.
+      // 7. Use functional components and React hooks (useState) for state management.
+      // 8. Bonus: Ensure the app is responsive for mobile and desktop.
+      // 9. Bonus: Add basic input validation (e.g., prevent empty todos from being added).
+      
+      return (
+        <div>
+          <h1>Todo App (Implement Me!)</h1>
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>
